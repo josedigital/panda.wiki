@@ -1,0 +1,3 @@
+- click the login link on the honepage or go to /login.
+- click the 'login with github' link and authorize the app. this should redirect you to your profile page and list out your repos.
+- please report any issues you experience with login.
